@@ -1,0 +1,171 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Header styles */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3%;
+  background-color: #f8f9fa;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid #e9ecef;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #343a40;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Menu styles */
+.menu {
+  position: absolute;
+  left: 1rem; 
+}
+
+.menu-button {
+  background-color: #343a40;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.menu-button:hover {
+  background-color: #505050;
+}
+
+/* Dropdown menu */
+.dropdown {
+  position: absolute;
+  top: 100%; 
+  left: 1rem; 
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.dropdown li {
+  padding: 0.5rem 1rem;
+}
+
+.dropdown li a {
+  text-decoration: none;
+  color: #343a40;
+  font-size: 1rem;
+}
+
+.dropdown li a:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown button {
+  background: none;
+  border: none;
+  color: #343a40;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.dropdown button:hover {
+  background-color: #f0f0f0;
+}
+
+.auth-buttons {
+  margin-left: 1rem;
+  display: inline-block;
+}
+
+.auth-buttons .menu-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.auth-buttons .menu-button:hover {
+  background-color: #0056b3;
+}
+
+#root {
+  padding-top: 5rem; 
+}
+
+.footer {
+  background-color: #343a40;
+  color: #ffffff;
+  width: 100%;
+  left :0;
+  position: fixed; /* Makes the footer stick to the bottom */
+  bottom: 0;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}

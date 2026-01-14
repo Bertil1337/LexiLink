@@ -1,0 +1,68 @@
+
+
+
+.Leaderboard h1 {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+/* Container for all sections */
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  flex-wrap: wrap;
+}
+
+
+.Leaderboard-section {
+  background-color: #fff;
+  border-radius: 8px;
+  width: 250px;
+  padding: 1em;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Specific styling per rank */
+.Bronze-stats {
+  border: 2px solid #cd7f32;
+  background: linear-gradient(135deg, #fbe9d7, #f3c37b);
+}
+
+.Silver-stats {
+  border: 2px solid #c0c0c0;
+  background: linear-gradient(135deg, #f6f6f6, #d9d9d9);
+}
+
+.Gold-stats {
+  border: 2px solid #ffd700;
+  background: linear-gradient(135deg, #fff8d1, #ffecb3);
+}
+
+.Diamond-stats {
+  border: 2px solid #b9f2ff;
+  background: linear-gradient(135deg, #e0f7ff, #b3e5fc);
+}
+
+.Leaderboard-section h2 {
+  margin-bottom: 0.75em;
+  font-size: 1.5em;
+}
+
+.player {
+  background-color: rgba(255, 255, 255, 0.8);
+  margin: 0.5em 0;
+  padding: 0.5em;
+  border-radius: 4px;
+  transition: transform 0.25s ease;
+}
+
+.player:hover {
+  transform: scale(1.02);
+}
+
+.player p {
+  margin: 0.25em 0;
+  font-size: 1em;
+}
